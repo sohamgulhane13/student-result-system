@@ -1,0 +1,13 @@
+run = "mvn -q spring-boot:run"
+language = "java"
+entrypoint = "pom.xml"
+
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+
+[[ports]]
+localPort = 8080
+externalPort = 80
